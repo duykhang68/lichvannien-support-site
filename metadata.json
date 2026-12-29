@@ -1,0 +1,6 @@
+{
+  "name": "Lịch Vạn Niên — Nguyễn Duy Khang",
+  "description": "Trang thông tin chính thức của ứng dụng Lịch Vạn Niên (iOS) do Nguyễn Duy Khang phát triển và tệp xác minh app-ads.txt.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
